@@ -1,0 +1,8 @@
+arm,n_table1,booking_rate_pct,rate_status,rate_source,fig2_bar_pct,bookings_implied,n_implied
+no_reminder,192,8.9,exact,"Stated in the text of Section 4.1",8.85,17,192
+neutral,217,23.0,exact,"Stated in the text of Section 4.1",23.04,50,217
+pos_f,202,21.9,estimated,"Not printed anywhere. Measured from the Figure 2 bar in the PDF vector drawing and consistent with Table 2 column 2",21.94,43,196
+pos_m,196,16.3,exact,"Stated in the text of Section 4.1",16.34,33,202
+neg_f,213,17.4,estimated,"Not printed anywhere. Measured from the Figure 2 bar in the PDF vector drawing and consistent with Table 2 column 2",17.39,36,207
+neg_m,207,17.8,estimated,"Not printed anywhere. Measured from the Figure 2 bar in the PDF vector drawing and consistent with Table 2 column 2",17.84,38,213
+all_reminders,1035,19.3,exact,"Stated in the text of Section 4.1. N is the sum of the five reminder arms",,200,1035

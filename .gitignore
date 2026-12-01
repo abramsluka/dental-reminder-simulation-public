@@ -1,0 +1,22 @@
+# Secrets. Luka fills in .env himself and it never gets committed.
+.env
+.env.*
+!.env.example
+
+# The source paper stays out of the repo. Download it from docs.iza.org/dp6699.pdf.
+data/source/*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Local agent instructions and session notes
+/AGENTS.md
+/JOURNAL.md
+/CLAUDE_CODE_MEMORY.md
